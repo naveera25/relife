@@ -1,0 +1,8 @@
+{
+  "name": "ReLife AI",
+  "description": "Don't Throw It. Transform It. AI-powered sustainability platform turning everyday waste into purposeful, creative design.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
